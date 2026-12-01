@@ -1,4 +1,5 @@
-● Operational Comparison: South Korea vs. North American SOC
+● Operational Comparison
+
 Objective: This exercise compares my past 24/7 enterprise monitoring experience in South Korea with North American SOC frameworks to bridge operational gaps for a SOC Analyst role in Canada.
 
 ● Team Shift Structure: Four analysts maintained continuous 24/7 monitoring coverage using a four-team, two-shift day and night schedule.
