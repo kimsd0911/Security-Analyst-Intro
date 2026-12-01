@@ -15,4 +15,8 @@ Objective: This exercise compares my past 24/7 enterprise monitoring experience 
 ● Key Takeaway & Tool Adaptation
 Transferable Core Principles: While slight differences may exist depending on a company's size and industry, the underlying operational principles remain the same even if the specific tool names differ.
 
+<<<<<<< HEAD:(2)Roles.md
 ●Hands-On Lab Practice: To build practical familiarity with industry-standard software, I actively practiced using widely adopted tools such as SIEM, Splunk, and Wireshark in subsequent labs.
+=======
+Hands-On Lab Practice: To build practical familiarity with industry-standard software, I actively practiced using widely adopted tools such as SIEM, Splunk, and Wireshark in subsequent labs.
+>>>>>>> 5fb14ebca21192cced320e29605291d41ec68406:(2)SOC-Roles%Structure.md
