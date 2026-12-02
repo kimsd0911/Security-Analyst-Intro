@@ -14,7 +14,9 @@ Objective: This exercise compares my past 24/7 enterprise monitoring experience 
 
 ![Roles](Roles.PNG)
 
-●Local Hardware Failures: Contacted responsible engineers directly and ●facilitated physical access to the server room for on-site repairs.
+●Local Hardware Failures: Contacted responsible engineers directly and 
+
+●facilitated physical access to the server room for on-site repairs.
 
 ● Key Takeaway & Tool Adaptation
 Transferable Core Principles: While slight differences may exist depending on a company's size and industry, the underlying operational principles remain the same even if the specific tool names differ.
