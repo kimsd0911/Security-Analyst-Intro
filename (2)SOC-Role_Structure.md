@@ -4,7 +4,7 @@ Objective: This exercise compares my past 24/7 enterprise monitoring experience 
 
 ● Team Shift Structure: Four analysts maintained continuous 24/7 monitoring coverage using a four-team, two-shift day and night schedule.
 
-![Team_Structure](Team_Structure.png)
+![Team_Structure](Team_Structure.PNG)
 
 ● Organizational Hierarchy: Unlike specialized Western SOC tiers, there were no separate higher-tier analysts, SOC Engineers, Penetration Testers, or CERT Leads. The team reported directly to a SOC Leader and a Manager.
 
@@ -12,7 +12,7 @@ Objective: This exercise compares my past 24/7 enterprise monitoring experience 
 
 ●Remote/Cross-Departmental Alerts: Escalated incidents to the Manager to coordinate resolution with external, regional, or international teams.
 
-![Roles](Roles.png)
+![Roles](Roles.PNG)
 
 ●Local Hardware Failures: Contacted responsible engineers directly and ●facilitated physical access to the server room for on-site repairs.
 
