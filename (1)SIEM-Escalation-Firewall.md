@@ -1,3 +1,4 @@
+![Dashboard](SIEM_Dashboard.png)
 1. Practice Details
 Objective: 
   Accurately report incidents to the appropriate person in charge upon occurrence. Review the SIEM Dashboard and detect events corresponding to severity levels.
